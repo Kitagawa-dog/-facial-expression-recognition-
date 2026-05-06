@@ -1,0 +1,15 @@
+{
+  "model_config": {
+    "train_data_root": "CH6/train",
+    "test_data_root": "CH6/val",
+    "num_class": 7,
+    "device": "cuda:0",
+    "seed": 0,
+    "save_path": "save_path/",
+    "batch_size": 8,
+    "epochs": 5,
+    "img_size": 224,
+    "learning_rate": 0.0001,
+    "optimizer": "Adam"
+  }
+}
